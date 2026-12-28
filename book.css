@@ -362,3 +362,20 @@ a { color: inherit; text-decoration: none; }
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Couvertures originales */
+.nav__brand-mark, .nav__brand-mark span { color: #74665d; font-weight: 700; white-space: nowrap; }
+.book-3d__front { padding: 0; background: #f5f2eb !important; }
+.book-3d__front::before, .book-3d__front::after { display: none; }
+.book-3d__image { height: 100%; width: 100%; object-fit: contain; display: block; }
+.book-hero__title--confinitude { font-size: clamp(2.2rem, 5vw, 4rem); }
+.book-hero__title--long { font-size: clamp(2.4rem, 5vw, 4.3rem); line-height: 1.05; }
+.book-availability { font-size: .88rem; font-weight: 600; color: var(--ink); margin: 0 0 1rem; }
+.book-hero__cta + .book-availability { margin: 1rem 0 0; }
+.synopsis--full { display: block; max-width: 900px; }
+.other-books__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.other-book-card__cover--photo { height: 210px; padding: 12px; }
+.other-book-card__cover--photo img { width: 100%; height: 100%; object-fit: contain; }
+.other-book-card__cover--photo::after { display: none; }
+@media (max-width: 900px) { .other-books__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .other-books__grid { grid-template-columns: 1fr 1fr; gap: .75rem; } .other-book-card__cover--photo { height: 170px; } .other-book-card__body { padding: .8rem; } }

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L’intelligence ne fait pas le bonheur — Xavier de Broca</title>
+  <meta name="description" content="L’intelligence ne fait pas le bonheur : un polar californien d’anticipation de Xavier de Broca." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="book.css" />
+  <style>
+    :root { --book-accent: #896f40; --book-bg-a: #136b91; --book-bg-b: #0d425c; --book-spine: #164b62; }
+    .book-3d__front { background: linear-gradient(160deg, var(--book-bg-a), var(--book-bg-b)); }
+    .book-3d__spine { background: var(--book-spine); }
+    .book-3d__title { color: var(--book-accent); }
+    .other-book-card__cover[data-cover="mission"]     { background: linear-gradient(160deg, #2a2113, #120d05); color: #e0c884; }
+    .other-book-card__cover[data-cover="confinitude"] { background: linear-gradient(160deg, #243024, #0c130c); color: #9ec79a; }
+    .other-book-card__cover[data-cover="ateliers"]    { background: linear-gradient(160deg, #311d24, #14080d); color: #d68faa; }
+    /* Circuit decoration on hero */
+    .book-hero { position: relative; overflow: hidden; }
+    .book-hero::before {
+      content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 55%;
+      background: radial-gradient(900px 700px at 80% 40%, rgba(111,143,214,0.08), transparent 70%);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand">
+      <span class="nav__brand-mark">Xavier de Broca</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigation">
+      <a href="index.html#oeuvres">Œuvres</a>
+      <a href="index.html#auteur">L'auteur</a>
+      <a href="index.html#univers">Univers</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="book-hero">
+    <div class="book-hero__cover reveal" data-reveal>
+      <div class="book-3d">
+        <div class="book-3d__spine"><span>L’intelligence ne fait pas le bonheur · Xavier de Broca</span></div>
+        <div class="book-3d__front"><img class="book-3d__image" src="cover-intelligence.webp" alt="Couverture de L’intelligence ne fait pas le bonheur" /></div>
+        <div class="book-3d__shadow"></div>
+      </div>
+    </div>
+    <div class="book-hero__content">
+      <a href="index.html#oeuvres" class="book-hero__back reveal" data-reveal>← Tous les livres</a>
+      <span class="book-hero__tag reveal" data-reveal>Roman policier</span>
+      <h1 class="book-hero__title book-hero__title--long reveal" data-reveal>L’intelligence ne fait pas le bonheur</h1>
+      <p class="book-hero__lead reveal" data-reveal><strong>Heureux ou intelligent, faut-il choisir ?</strong><br><br>Si l’intelligence ne fait pas le bonheur,<br>Un bon roman, lui, peut y contribuer.</p>
+      <div class="book-hero__meta reveal" data-reveal>
+        <div class="book-hero__meta-item"><span>Autoédition</span><strong>Bookelis</strong></div>
+        <div class="book-hero__meta-item"><span>Année</span><strong>2027</strong></div>
+        <div class="book-hero__meta-item"><span>Pages</span><strong>218</strong></div>
+        <div class="book-hero__meta-item"><span>Genre</span><strong>Roman</strong></div>
+      </div>
+      <div class="book-hero__cta reveal" data-reveal>
+        <a href="https://livres.bookelis.com/policier/83639-L-intelligence-ne-fait-pas-le-bonheur.html" class="btn btn--primary" target="_blank" rel="noopener">Commander · 20 €</a>
+        <a href="contact.html" class="btn btn--ghost">Écrire à l’auteur</a>
+      </div>
+      <p class="book-availability reveal" data-reveal>Disponible dans toutes les librairies et sur les plateformes à partir de février 2027</p>
+    </div>
+  </section>
+  <section class="synopsis synopsis--full">
+    <div class="synopsis__body reveal" data-reveal>
+      <p class="synopsis__kicker">Quatrième de couverture</p>
+              <p>Los Angeles, 2032. Sur les trottoirs brûlants de la Californie, l'ombre de Raymond Chandler plane encore. Mais le crime a quitté les paillettes de Hollywood pour les milliards de la Silicon Valley.</p>
+        <p>Alex, jeune Français, et son ami Ethan, étudiants journalistes, assistent à un meurtre en pleine rue. C’est l'opportunité d’un bon papier ! Tout s'enchaîne.</p>
+        <p>Pourquoi ce tueur en série signe-t-il ses crimes d’un cœur de pierre gravé de cinq lettres énigmatiques : TSTBH ? Pourquoi toutes les victimes ont-elles étudié à Stanford ?</p>
+        <p>Entre femmes fatales de l'ère digitale, villas ultra-sécurisées de Mountain View et algorithmes manipulateurs, les deux amis enquêtent, chroniquent, tiennent en haleine la Californie.</p>
+        <p>Les voilà plongés dans les entrailles d'un puissant réseau social, HappyPeople, qui promet le bonheur à tous ses membres.</p>
+        <p>Un polar d’anticipation, drôle, insolent et débridé, où la quête du bonheur semble écartelée entre servilité heureuse et intelligence tourmentée.</p>
+        <p class="hero__closing"><em>De Hollywood à la Silicon Valley…<br>Le décor a changé. Pas la nature humaine.</em></p>
+    </div>
+  </section>
+  <section class="other-books">
+    <h2 class="other-books__title">Les autres œuvres</h2>
+    <div class="other-books__grid">
+      <a href="meurtre-artificiel.html" class="other-book-card reveal" data-reveal>
+        <div class="other-book-card__cover other-book-card__cover--photo"><img src="cover-meurtre.webp" alt="Couverture de Meurtre artificiel" loading="lazy" /></div>
+        <div class="other-book-card__body"><span class="other-book-card__tag">Thriller d’anticipation · 2023</span><p class="other-book-card__name">Meurtre artificiel</p></div>
+      </a>
+      <a href="confinitude.html" class="other-book-card reveal" data-reveal>
+        <div class="other-book-card__cover other-book-card__cover--photo"><img src="cover-confinitude.webp" alt="Couverture de Confinitude" loading="lazy" /></div>
+        <div class="other-book-card__body"><span class="other-book-card__tag">Recueil de nouvelles · 2020</span><p class="other-book-card__name">Confinitude</p></div>
+      </a>
+      <a href="ateliers.html" class="other-book-card reveal" data-reveal>
+        <div class="other-book-card__cover other-book-card__cover--photo"><img src="cover-ateliers.webp" alt="Couverture de Ateliers" loading="lazy" /></div>
+        <div class="other-book-card__body"><span class="other-book-card__tag">Recueil de nouvelles · 2019</span><p class="other-book-card__name">Ateliers</p></div>
+      </a>
+      <a href="mission.html" class="other-book-card reveal" data-reveal>
+        <div class="other-book-card__cover other-book-card__cover--photo"><img src="cover-mission.webp" alt="Couverture de Mission" loading="lazy" /></div>
+        <div class="other-book-card__body"><span class="other-book-card__tag">Roman d’anticipation · 2018</span><p class="other-book-card__name">Mission</p></div>
+      </a>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand">Xavier de Broca</span>
+      <span class="footer__copy">© <span id="year"></span> — Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script src="book.js"></script>
+</body>
+</html>

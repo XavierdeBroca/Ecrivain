@@ -801,3 +801,39 @@ section { position: relative; z-index: 2; }
 .nav__links a.active {
   color: var(--accent);
 }
+
+/* Présentation des cinq ouvrages */
+.nav__brand-mark, .nav__brand-mark span { color: #74665d; font-weight: 700; }
+.nav__brand-mark { white-space: nowrap; }
+.hero { min-height: auto; padding-bottom: clamp(35px, 6vw, 75px); }
+.hero__author { color: #74665d; font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 5rem); font-weight: 700; line-height: 1.05; }
+.hero__question { font-family: var(--serif); color: var(--ink); font-size: clamp(1.45rem, 3vw, 2.4rem); line-height: 1.2; margin: .8rem 0 2rem; }
+.hero__feature { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.hero__cover-wrap { margin: 0; justify-content: center; }
+.hero__cover-img { width: 100%; max-width: 380px; height: auto; }
+.hero__blurb { font-size: 1rem; line-height: 1.62; color: var(--ink); font-weight: 600; }
+.hero__blurb p + p { margin-top: .9rem; }
+.hero__closing { font-family: var(--serif); font-size: 1.35rem; }
+.section-head__kicker--major { font-weight: 700; color: #74665d; font-size: clamp(1.05rem, 2vw, 1.5rem); letter-spacing: .16em; }
+.section-head__kicker--underlined { text-decoration: underline; text-underline-offset: .25em; }
+.works .section-head__sub { max-width: 72ch; }
+.works__grid { align-items: stretch; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.book { align-items: flex-start; }
+.book__cover--photo { padding: 0; aspect-ratio: auto; flex: 0 0 clamp(104px, 14vw, 155px); align-self: flex-start; }
+.book__cover--photo img { width: 100%; height: auto; display: block; }
+.book__cover--photo::before, .book__cover--photo::after { display: none; }
+.book__body { flex: 1; min-width: 0; align-self: stretch; }
+.book__title { overflow-wrap: anywhere; }
+.book[href="confinitude.html"] .book__title { font-size: clamp(1.25rem, 2.2vw, 1.8rem); white-space: nowrap; }
+.author__subtitle { font-family: var(--serif); font-size: clamp(1.35rem, 2.5vw, 2rem); color: var(--ink); font-style: italic; margin: .65rem 0 1.1rem; }
+.contact__sub, .contact__order-heading { color: #181614; font-weight: 700; }
+.contact__inner { max-width: 940px; }
+.contact__order-heading { margin-top: 2rem; }
+.contact__books { list-style: none; margin: 1rem 0 0; text-align: left; }
+.contact__books li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto; align-items: center; gap: 1rem; border-top: 1px solid var(--line); padding: 1.15rem 0; }
+.contact__book-title { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; color: #171512; }
+.contact__book-title:hover { text-decoration: underline; }
+.contact__availability { font-size: .88rem; color: var(--ink); font-weight: 600; }
+@media (max-width: 900px) { .hero__feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1.5rem; } .works__grid { grid-template-columns: 1fr; } }
+@media (max-width: 680px) { .hero__feature { grid-template-columns: 1fr; } .hero__cover-img { max-width: 260px; } .hero__blurb { font-size: .96rem; } .book { flex-direction: row; gap: 1rem; padding: 1.1rem; } .book__cover--photo { flex: 0 0 100px; width: 100px; } .contact__books li { grid-template-columns: 1fr; gap: .55rem; } .contact__books .btn { justify-self: start; } }
+@media (max-width: 380px) { .book { flex-direction: column; } .book__cover--photo { flex-basis: auto; width: 135px; } }
