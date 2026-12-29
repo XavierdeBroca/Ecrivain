@@ -853,3 +853,8 @@ section { position: relative; z-index: 2; }
 .works + .quote-band { padding-top: 24px; }
 .universe { padding-bottom: 24px; }
 .universe + .universe-quotes { padding-top: 24px; }
+
+/* Boutons de commande : dimensions et alignement communs */
+.contact__books li > .btn { grid-column: 3; justify-self: end; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; box-sizing: border-box; width: 205px; max-width: 100%; min-height: 58px; text-align: center; line-height: 1.25; }
+.contact__books li > .btn span { display: block; white-space: nowrap; }
+@media (max-width: 680px) { .contact__books li > .btn { grid-column: 1; justify-self: start; } }
