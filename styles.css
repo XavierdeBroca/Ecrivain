@@ -837,3 +837,14 @@ section { position: relative; z-index: 2; }
 @media (max-width: 900px) { .hero__feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1.5rem; } .works__grid { grid-template-columns: 1fr; } }
 @media (max-width: 680px) { .hero__feature { grid-template-columns: 1fr; } .hero__cover-img { max-width: 260px; } .hero__blurb { font-size: .96rem; } .book { flex-direction: row; gap: 1rem; padding: 1.1rem; } .book__cover--photo { flex: 0 0 100px; width: 100px; } .contact__books li { grid-template-columns: 1fr; gap: .55rem; } .contact__books .btn { justify-self: start; } }
 @media (max-width: 380px) { .book { flex-direction: column; } .book__cover--photo { flex-basis: auto; width: 135px; } }
+
+/* Accueil et citations — décembre 2026 */
+.hero__announcement { font-size: clamp(1.7rem, 2.9vw, 2.7rem); }
+.hero__question { margin-top: 1.8rem; }
+.hero__closing { text-align: center; }
+.universe-quotes { display: grid; gap: 2rem; }
+.universe-quote { max-width: 760px; margin: 0 auto; text-align: center; }
+.universe-quote blockquote { font-family: var(--serif); font-size: clamp(1.3rem, 2.6vw, 2rem); font-style: italic; line-height: 1.4; }
+.universe-quote + .universe-quote { padding-top: 1.7rem; border-top: 1px solid var(--line); }
+.contact__actions .btn, .contact__books .btn { padding: .63rem 1.2rem; font-size: .82rem; }
+@media (min-width: 900px) { .hero__announcement { white-space: nowrap; } }

@@ -53,7 +53,7 @@
     .contact-reason__body h3 { font-size: 0.95rem; font-weight: 500; margin-bottom: 0.2rem; }
     .contact-reason__body p { font-size: 0.85rem; color: var(--ink-dim); line-height: 1.5; }
 
-    .contact-social { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .contact-social { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
     .contact-social a {
       display: inline-flex; align-items: center; gap: 0.5rem;
       padding: 0.6rem 1.1rem; border: 1px solid var(--line-soft); border-radius: 100px;
@@ -141,6 +141,8 @@
       display: block; background: rgba(158, 199, 154, 0.12);
       border: 1px solid rgba(158, 199, 154, 0.3); color: #9ec79a;
     }
+    .contact-email { color: var(--accent); text-decoration: underline; overflow-wrap: anywhere; }
+    .form-feedback.is-info { display: block; background: var(--bg); border: 1px solid var(--line); color: var(--ink); }
     .form-feedback.is-error {
       display: block; background: rgba(214, 143, 143, 0.12);
       border: 1px solid rgba(214, 143, 143, 0.3); color: #d68f8f;
@@ -182,6 +184,12 @@
         partenariat éditorial — toute demande est la bienvenue.
       </p>
 
+      <div class="contact-social reveal" data-reveal data-delay="180" aria-label="Réseaux et lectures">
+        <a href="https://www.babelio.com/livres/Broca-Meurtre-artificiel/1626956" target="_blank" rel="noopener">Babelio</a>
+        <!-- FACEBOOK_PROFILE -->
+        <a href="https://www.linkedin.com/in/xavier-de-broca-03b29313/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+
       <div class="contact-reasons reveal" data-reveal data-delay="200">
         <div class="contact-reason">
           <div class="contact-reason__icon">✍️</div>
@@ -213,40 +221,17 @@
         </div>
       </div>
 
-      <div class="contact-social reveal" data-reveal data-delay="280">
-        <a href="https://www.babelio.com/auteur/Xavier-de-Broca/559354" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-          Babelio
-        </a>
-        <a href="https://www.amazon.fr/Xavier-de-Broca/e/B07FTCP997" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
-          Amazon
-        </a>
-        <a href="https://www.linkedin.com/in/xavier-de-broca-03b29313/" target="_blank" rel="noopener">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn
-        </a>
-      </div>
+
     </div>
 
     <!-- RIGHT: form -->
     <div class="contact-form-wrap reveal" data-reveal data-delay="100">
       <h2>Votre message</h2>
-      <p>Réponse sous 48 h en général.</p>
+      <p>Préparez votre message, puis envoyez-le depuis votre messagerie. Vous pouvez aussi écrire directement à <a class="contact-email" href="mailto:xavier.debbroca.auteur@gmail.com">xavier.debbroca.auteur@gmail.com</a>.</p>
 
       <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></div>
 
-      <!--
-        FORMSPREE : remplacez YOUR_FORM_ID par votre identifiant Formspree.
-        Créez un compte gratuit sur https://formspree.io et copiez votre form endpoint.
-        Ex: action="https://formspree.io/f/abcdefgh"
-      -->
-      <form
-        id="contactForm"
-        action="https://formspree.io/f/YOUR_FORM_ID"
-        method="POST"
-        novalidate
-      >
+      <form id="contactForm" action="mailto:xavier.debbroca.auteur@gmail.com" method="POST" enctype="text/plain">
         <div class="form-row">
           <div class="form-group">
             <label for="prenom">Prénom *</label>
@@ -282,17 +267,11 @@
           <textarea id="message" name="message" placeholder="Votre message…" required minlength="20"></textarea>
         </div>
 
-        <!-- honeypot anti-spam -->
-        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
-        <!-- redirect après envoi désactivé (on gère en JS) -->
-        <input type="hidden" name="_next" value="false" />
-
         <button type="submit" class="form-submit" id="formSubmit">
-          Envoyer le message
+          Ouvrir ma messagerie
         </button>
         <p class="form-note">
-          Formulaire sécurisé via <a href="https://formspree.io" target="_blank" rel="noopener">Formspree</a>.
-          Vos données ne sont pas revendues.
+          Votre application de messagerie s’ouvrira avec le destinataire, l’objet et votre message préremplis. Il vous restera à l’envoyer.
         </p>
       </form>
     </div>
@@ -309,65 +288,24 @@
   <script>
     (() => {
       const form = document.getElementById("contactForm");
-      const btn  = document.getElementById("formSubmit");
-      const fb   = document.getElementById("formFeedback");
-
-      const showFeedback = (type, msg) => {
-        fb.className = `form-feedback is-${type}`;
-        fb.textContent = msg;
-        fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      };
-
-      /* client-side validation */
-      const validate = () => {
-        const required = form.querySelectorAll("[required]");
-        for (const el of required) {
-          if (!el.value.trim()) {
-            el.focus();
-            showFeedback("error", "Merci de remplir tous les champs obligatoires (*).");
-            return false;
-          }
-        }
-        const email = form.querySelector("#email");
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) {
-          email.focus();
-          showFeedback("error", "Merci de saisir une adresse e-mail valide.");
-          return false;
-        }
-        return true;
-      };
-
-      form.addEventListener("submit", async (e) => {
-        e.preventDefault();
-        fb.className = "form-feedback"; // reset
-
-        if (!validate()) return;
-
-        btn.classList.add("is-loading");
-        btn.textContent = "Envoi en cours…";
-
-        try {
-          const data = new FormData(form);
-          const res = await fetch(form.action, {
-            method: "POST",
-            body: data,
-            headers: { Accept: "application/json" },
-          });
-
-          if (res.ok) {
-            showFeedback("success", "✓ Votre message a bien été envoyé. Xavier de Broca vous répondra dans les 48 h.");
-            form.reset();
-          } else {
-            const json = await res.json().catch(() => ({}));
-            const errMsg = json?.errors?.map(e => e.message).join(", ") || "Erreur inconnue.";
-            showFeedback("error", `Une erreur est survenue : ${errMsg}. Merci de réessayer.`);
-          }
-        } catch {
-          showFeedback("error", "Impossible d'envoyer le message. Vérifiez votre connexion et réessayez.");
-        } finally {
-          btn.classList.remove("is-loading");
-          btn.textContent = "Envoyer le message";
-        }
+      const feedback = document.getElementById("formFeedback");
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        const subjectSelect = form.querySelector("#sujet");
+        const subject = subjectSelect.options[subjectSelect.selectedIndex].text;
+        const body = [
+          "Prénom : " + data.get("prenom"),
+          "Nom : " + data.get("nom"),
+          "Adresse e-mail : " + data.get("email"),
+          "",
+          data.get("message"),
+        ].join("\n");
+        const url = "mailto:xavier.debbroca.auteur@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        feedback.className = "form-feedback is-info";
+        feedback.textContent = "Le message est préparé. Vérifiez votre messagerie et cliquez sur Envoyer. Si elle ne s’ouvre pas, utilisez l’adresse ci-dessus.";
+        window.location.href = url;
       });
     })();
   </script>
