@@ -848,3 +848,8 @@ section { position: relative; z-index: 2; }
 .universe-quote + .universe-quote { padding-top: 1.7rem; border-top: 1px solid var(--line); }
 .contact__actions .btn, .contact__books .btn { padding: .63rem 1.2rem; font-size: .82rem; }
 @media (min-width: 900px) { .hero__announcement { white-space: nowrap; } }
+
+.works { padding-bottom: 24px; }
+.works + .quote-band { padding-top: 24px; }
+.universe { padding-bottom: 24px; }
+.universe + .universe-quotes { padding-top: 24px; }
