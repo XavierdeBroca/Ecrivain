@@ -57,7 +57,7 @@
     .contact-social a {
       display: inline-flex; align-items: center; gap: 0.5rem;
       padding: 0.6rem 1.1rem; border: 1px solid var(--line-soft); border-radius: 100px;
-      font-size: 0.82rem; color: var(--ink-dim);
+      font-size: 0.82rem; color: #79513a; font-weight: 600;
       transition: border-color 0.3s, color 0.3s;
     }
     .contact-social a:hover { border-color: var(--accent); color: var(--accent); }
@@ -186,7 +186,7 @@
 
       <div class="contact-social reveal" data-reveal data-delay="180" aria-label="Réseaux et lectures">
         <a href="https://www.babelio.com/livres/Broca-Meurtre-artificiel/1626956" target="_blank" rel="noopener">Babelio</a>
-        <!-- FACEBOOK_PROFILE -->
+        <a href="https://www.facebook.com/profile.php?id=61553146790757&amp;locale=fr_FR" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.linkedin.com/in/xavier-de-broca-03b29313/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
 
@@ -226,54 +226,8 @@
 
     <!-- RIGHT: form -->
     <div class="contact-form-wrap reveal" data-reveal data-delay="100">
-      <h2>Votre message</h2>
-      <p>Préparez votre message, puis envoyez-le depuis votre messagerie. Vous pouvez aussi écrire directement à <a class="contact-email" href="mailto:xavier.debbroca.auteur@gmail.com">xavier.debbroca.auteur@gmail.com</a>.</p>
-
-      <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></div>
-
-      <form id="contactForm" action="mailto:xavier.debbroca.auteur@gmail.com" method="POST" enctype="text/plain">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="prenom">Prénom *</label>
-            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required autocomplete="given-name" />
-          </div>
-          <div class="form-group">
-            <label for="nom">Nom *</label>
-            <input type="text" id="nom" name="nom" placeholder="Votre nom" required autocomplete="family-name" />
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="email">Adresse e-mail *</label>
-          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required autocomplete="email" />
-        </div>
-
-        <div class="form-group">
-          <label for="sujet">Objet du message *</label>
-          <select id="sujet" name="sujet" required>
-            <option value="" disabled selected>Choisir un sujet…</option>
-            <option value="dedicace">Dédicace & exemplaire signé</option>
-            <option value="conference">Conférence sur l'intelligence artificielle</option>
-            <option value="lecture">Avis de lecture</option>
-            <option value="presse">Presse & interview</option>
-            <option value="club">Club de lecture</option>
-            <option value="partenariat">Partenariat éditorial</option>
-            <option value="autre">Autre</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="message">Message *</label>
-          <textarea id="message" name="message" placeholder="Votre message…" required minlength="20"></textarea>
-        </div>
-
-        <button type="submit" class="form-submit" id="formSubmit">
-          Ouvrir ma messagerie
-        </button>
-        <p class="form-note">
-          Votre application de messagerie s’ouvrira avec le destinataire, l’objet et votre message préremplis. Il vous restera à l’envoyer.
-        </p>
-      </form>
+      <h2>Écrire à l’auteur</h2>
+      <p><a class="contact-email" style="color:#79513a;font-weight:600" href="mailto:xavier.debroca.auteur@gmail.com">xavier.debroca.auteur@gmail.com</a></p>
     </div>
   </main>
 
@@ -285,29 +239,6 @@
   </footer>
 
   <script src="book.js"></script>
-  <script>
-    (() => {
-      const form = document.getElementById("contactForm");
-      const feedback = document.getElementById("formFeedback");
-      form.addEventListener("submit", (event) => {
-        event.preventDefault();
-        if (!form.reportValidity()) return;
-        const data = new FormData(form);
-        const subjectSelect = form.querySelector("#sujet");
-        const subject = subjectSelect.options[subjectSelect.selectedIndex].text;
-        const body = [
-          "Prénom : " + data.get("prenom"),
-          "Nom : " + data.get("nom"),
-          "Adresse e-mail : " + data.get("email"),
-          "",
-          data.get("message"),
-        ].join("\n");
-        const url = "mailto:xavier.debbroca.auteur@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-        feedback.className = "form-feedback is-info";
-        feedback.textContent = "Le message est préparé. Vérifiez votre messagerie et cliquez sur Envoyer. Si elle ne s’ouvre pas, utilisez l’adresse ci-dessus.";
-        window.location.href = url;
-      });
-    })();
-  </script>
+  
 </body>
 </html>
