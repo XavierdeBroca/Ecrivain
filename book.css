@@ -382,3 +382,30 @@ a { color: inherit; text-decoration: none; }
 
 /* Boutons de commande et de contact plus compacts */
 .book-hero__cta .btn { padding: .63rem 1.2rem; font-size: .82rem; }
+
+/* Menu et commandes harmonisés sur toutes les pages. */
+.nav__brand-mark, .nav__brand-mark span { color: #74665d; font-weight: 700; font-size: 1.65rem; }
+.nav__links { letter-spacing: .02em; }
+.btn.btn--order {
+  display: inline-flex; flex-direction: column; justify-content: center; align-items: center;
+  width: 205px; max-width: 100%; min-height: 58px; box-sizing: border-box;
+  padding: .63rem 1rem; gap: .12rem; line-height: 1.25; text-align: center;
+  font-size: .85rem; font-weight: 600; letter-spacing: 0;
+}
+.btn--order span { display: block; white-space: nowrap; }
+
+.nav__links a.active, .nav__links a[aria-current="page"] { color: var(--accent); }
+.book-hero { min-height: auto; padding-bottom: 28px; }
+.book-hero__cover { align-self: center; }
+.book-cover-original { width: clamp(200px, 28vw, 320px); max-width: 100%; height: auto; display: block; border-radius: 6px; box-shadow: 0 8px 30px rgba(26,24,18,.20), 0 2px 8px rgba(26,24,18,.12); }
+.book-hero__back { margin-bottom: 1.4rem; }
+.book-hero__lead { margin-bottom: 1.7rem; }
+.book-hero__meta { margin-bottom: 1.6rem; }
+.book-hero__cta { align-items: center; }
+.book-availability { font-size: 1.06rem; font-weight: 600; line-height: 1.5; }
+.book-digital { color: var(--ink-dim); font-size: 1rem; margin: -.25rem 0 1rem; line-height: 1.5; }
+.synopsis { padding-top: clamp(16px, 3vw, 36px); }
+.extract__card--wide { grid-column: 1 / -1; text-align: center; }
+.extract__card--wide::before { display: none; }
+.extract__card--wide .extract__text { font-weight: 600; font-size: clamp(1.2rem,2.2vw,1.7rem); }
+@media (max-width: 900px) { .book-hero { padding-top: 110px; gap: 1.75rem; } }

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Médias — Xavier de Broca</title>
+  <meta name="description" content="Articles de presse et interventions de Xavier de Broca." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="book.css" />
+  <style>
+    .media-page { max-width: 1160px; margin: 0 auto; padding: 125px clamp(20px,5vw,60px) 70px; position: relative; z-index: 1; }
+    .media-page h1 { font-family: var(--serif); font-size: clamp(2.6rem,6vw,4rem); line-height: 1.1; font-weight: 600; color: #74665d; margin-bottom: 2rem; }
+    .media-page h2 { font-family: var(--serif); font-size: clamp(1.7rem,3vw,2.4rem); font-weight: 600; margin: 2rem 0 1.15rem; }
+    .media-article { margin: 0 0 1.5rem; border: 1px solid var(--line); border-radius: 12px; background: var(--bg-card); padding: clamp(12px,2.4vw,25px); }
+    .media-article h3 { font-family: var(--serif); font-size: clamp(1.25rem,2.6vw,1.8rem); font-weight: 600; margin-bottom: 1rem; }
+    .media-article img { width: 100%; height: auto; display: block; border-radius: 4px; }
+    .media-article a { color: #79513a; font-weight: 600; }
+    .media-article a:hover { text-decoration: underline; }
+    .media-open { display: inline-block; margin-top: .8rem; font-size: .92rem; }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand">
+      <span class="nav__brand-mark">Xavier de Broca</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="index.html#oeuvres">Œuvres</a>
+      <a href="index.html#auteur">L'auteur</a>
+      <a href="textes.html">Textes</a>
+      <a href="index.html#univers">Univers</a>
+      <a href="medias.html" class="active" aria-current="page">Médias</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="media-page">
+    <h1>Médias</h1>
+    <h2>Articles de presse</h2>
+    <article class="media-article">
+      <h3>Sud Ouest — Xavier de Broca signe un polar intelligent mais pas artificiel</h3>
+      <a href="media-sud-ouest.jpeg" target="_blank" rel="noopener"><img src="media-sud-ouest.jpeg" alt="Article de Sud Ouest : Xavier de Broca signe un polar intelligent mais pas artificiel" width="1053" height="394" /></a>
+      <a class="media-open" href="media-sud-ouest.jpeg" target="_blank" rel="noopener">Agrandir l’article →</a>
+    </article>
+    <article class="media-article">
+      <h3>La littérature comme antidote à l’intelligence artificielle</h3>
+      <a href="media-samoens.jpeg" target="_blank" rel="noopener"><img src="media-samoens.jpeg" alt="Article de presse à Samoëns : La littérature comme antidote à l’intelligence artificielle" width="1136" height="724" loading="lazy" /></a>
+      <a class="media-open" href="media-samoens.jpeg" target="_blank" rel="noopener">Agrandir l’article →</a>
+    </article>
+    <h2>Radio</h2>
+    <article class="media-article">
+      <h3>Radio Giffre — Faut-il avoir peur de l’intelligence artificielle ?</h3>
+      <a href="https://www.radiogiffre.com/rubrique-faut-il-avoir-peur-de-lintelligence-artificielle-avec-xavier-de-broca-1-introduction-2-historique/" target="_blank" rel="noopener">Écouter l’émission →</a>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a href="index.html" class="footer__brand">Xavier de Broca</a>
+      <span class="footer__copy">© <span id="year"></span> — Tous droits réservés.</span>
+    </div>
+  </footer>
+
+  <script src="book.js"></script>
+  
+</body>
+</html>

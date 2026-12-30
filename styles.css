@@ -858,3 +858,29 @@ section { position: relative; z-index: 2; }
 .contact__books li > .btn { grid-column: 3; justify-self: end; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; box-sizing: border-box; width: 205px; max-width: 100%; min-height: 58px; text-align: center; line-height: 1.25; }
 .contact__books li > .btn span { display: block; white-space: nowrap; }
 @media (max-width: 680px) { .contact__books li > .btn { grid-column: 1; justify-self: start; } }
+
+/* Menu et commandes harmonisés sur toutes les pages. */
+.nav__brand-mark, .nav__brand-mark span { color: #74665d; font-weight: 700; font-size: 1.65rem; }
+.nav__links { letter-spacing: .02em; }
+.btn.btn--order {
+  display: inline-flex; flex-direction: column; justify-content: center; align-items: center;
+  width: 205px; max-width: 100%; min-height: 58px; box-sizing: border-box;
+  padding: .63rem 1rem; gap: .12rem; line-height: 1.25; text-align: center;
+  font-size: .85rem; font-weight: 600; letter-spacing: 0;
+}
+.btn--order span { display: block; white-space: nowrap; }
+
+.hero__blurb { font-weight: 400; }
+.hero__blurb strong { font-weight: 700; }
+.hero__question { font-style: italic; }
+.hero__discover { text-align: right; }
+.hero__discover-link { background: #74665d; color: #fff; border-radius: 8px; padding: .75rem 1rem; font-size: .88rem; font-weight: 500; }
+.hero__discover-link:hover, .hero__discover-link:focus-visible { background: #594b42; }
+.book__more { color: #684c2f; font-weight: 700; }
+.book:hover .book__more { text-decoration: underline; }
+.contact__availability { font-size: 1rem; font-weight: 600; }
+.contact__title { font-weight: 700; }
+.universe { padding-bottom: 16px; }
+.universe .universe-quotes { padding-top: 20px; padding-bottom: 0; gap: 1.25rem; }
+.universe .universe-quote + .universe-quote { padding-top: 1rem; }
+.universe .quote-band__source { margin-top: .65rem; }

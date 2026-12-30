@@ -7,7 +7,7 @@
   <meta name="description" content="Textes courts de Xavier de Broca : nouvelles, récits, poésie." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <style>
     /* ---- Layout textes ---- */
@@ -102,6 +102,7 @@
       padding: 0.1rem 0.6rem 0 0;
       color: var(--accent);
     }
+    .texte-body .texte-date::first-letter { font: inherit; float: none; line-height: inherit; padding: 0; color: inherit; }
     .texte-body em {
       font-style: italic;
       color: var(--ink);
@@ -173,13 +174,14 @@
   <!-- Navigation -->
   <header class="nav" id="nav">
     <a href="index.html" class="nav__brand">
-      <span class="nav__brand-mark">Xavier<span> de Broca</span></span>
+      <span class="nav__brand-mark">Xavier de Broca</span>
     </a>
     <nav class="nav__links" aria-label="Navigation principale">
       <a href="index.html#oeuvres">Œuvres</a>
       <a href="index.html#auteur">L'auteur</a>
-      <a href="textes.html" class="active">Textes</a>
+      <a href="textes.html" class="active" aria-current="page">Textes</a>
       <a href="index.html#univers">Univers</a>
+      <a href="medias.html">Médias</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -210,7 +212,7 @@
       <h1>L'automate</h1>
 
       <div class="texte-body">
-        <p>21 février 2022. Soirée pure.</p>
+        <p class="texte-date">21 février 2022. Soirée pure.</p>
         <p>Parfois, la vie est un cristal. Devant moi, le soleil mourant déploie à l'horizon des tons orangés qui se fanent peu à peu. L'océan s'étend, presque jusqu'à moi, sombre et lustré, souligné par l'écume de vagues sauvages que domptent des surfeurs tardifs, amants solitaires de la lumière et de la mer.</p>
         <p>Je lui fais face dans mon fauteuil, un single malt à la main, au centre d'une arène sonore où Bach se joue du soir. Je savoure l'harmonie implacable du mathématicien de l'âme, l'horizon qui se dérobe, le liquide doré qui flamboie dans mon verre. Sur la table à ma droite, le jeu d'échec. Les ombres des pièces s'allongent jusqu'à se fondre dans ce néant où s'enfonce la nuit. Chaque soir, Bach accompagne cette heure mystérieuse que je goûte, seul, dans ma maison de Bidart. Depuis deux ans, j'y jouis de mes heures de retraite, de <em>jubilación</em>, comme disent les Espagnols. J'y vis mes dernières passions : la musique de Jean-Sébastien, le ballet de la lumière et de l'océan, la gastronomie, les échecs — fascinant théâtre miniature.</p>
         <p>Je ne tolère qu'un seul compagnon : Alan. Artiste-cuisinier de génie, créateur de saveurs, il me devine comme s'il m'avait créé. Avec lui les pintades, les bars, les oies, trouvent leur dimension ultime, le sens de leur vie. Les cèpes, les échalotes, les foies gras poêlés, embaument mon air, aiguisent mes papilles. Pourtant, Alan doit sa présence à d'autres talents : professeur d'échecs, il m'aide à ressusciter le joueur que j'étais à vingt ans. Ma notation Elo progresse chaque jour, je suis maintenant reconnu dans les compétitions numériques.</p>

@@ -7,7 +7,7 @@
   <meta name="description" content="Écrire à Xavier de Broca. Pour une dédicace, une conférence sur l'intelligence artificielle, ou partager une lecture." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="book.css" />
   <style>
     :root { --book-accent: #c9a14a; }
@@ -53,7 +53,7 @@
     .contact-reason__body h3 { font-size: 0.95rem; font-weight: 500; margin-bottom: 0.2rem; }
     .contact-reason__body p { font-size: 0.85rem; color: var(--ink-dim); line-height: 1.5; }
 
-    .contact-social { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
+    .contact-social { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.8rem; }
     .contact-social a {
       display: inline-flex; align-items: center; gap: 0.5rem;
       padding: 0.6rem 1.1rem; border: 1px solid var(--line-soft); border-radius: 100px;
@@ -163,11 +163,13 @@
     <a href="index.html" class="nav__brand">
       <span class="nav__brand-mark">Xavier de Broca</span>
     </a>
-    <nav class="nav__links" aria-label="Navigation">
+    <nav class="nav__links" aria-label="Navigation principale">
       <a href="index.html#oeuvres">Œuvres</a>
       <a href="index.html#auteur">L'auteur</a>
+      <a href="textes.html">Textes</a>
       <a href="index.html#univers">Univers</a>
-      <a href="contact.html" aria-current="page">Contact</a>
+      <a href="medias.html">Médias</a>
+      <a href="index.html#contact">Contact</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -184,36 +186,31 @@
         partenariat éditorial — toute demande est la bienvenue.
       </p>
 
-      <div class="contact-social reveal" data-reveal data-delay="180" aria-label="Réseaux et lectures">
-        <a href="https://www.babelio.com/livres/Broca-Meurtre-artificiel/1626956" target="_blank" rel="noopener">Babelio</a>
-        <a href="https://www.facebook.com/profile.php?id=61553146790757&amp;locale=fr_FR" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.linkedin.com/in/xavier-de-broca-03b29313/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
 
       <div class="contact-reasons reveal" data-reveal data-delay="200">
         <div class="contact-reason">
-          <div class="contact-reason__icon">✍️</div>
+
           <div class="contact-reason__body">
             <h3>Dédicace & signature</h3>
             <p>Pour obtenir un exemplaire dédicacé ou organiser une séance de signature.</p>
           </div>
         </div>
         <div class="contact-reason">
-          <div class="contact-reason__icon">🎤</div>
+
           <div class="contact-reason__body">
             <h3>Conférence sur l'IA</h3>
             <p>Xavier de Broca donne des conférences sur l'intelligence artificielle et son impact.</p>
           </div>
         </div>
         <div class="contact-reason">
-          <div class="contact-reason__icon">📖</div>
+
           <div class="contact-reason__body">
             <h3>Avis de lecture</h3>
             <p>Partager votre ressenti sur un roman, une question sur l'œuvre ou l'univers de l'auteur.</p>
           </div>
         </div>
         <div class="contact-reason">
-          <div class="contact-reason__icon">🤝</div>
+
           <div class="contact-reason__body">
             <h3>Presse & partenariats</h3>
             <p>Demande d'interview, article de presse, club de lecture, partenariat éditorial.</p>
@@ -221,6 +218,11 @@
         </div>
       </div>
 
+      <div class="contact-social reveal" data-reveal data-delay="180" aria-label="Réseaux et lectures">
+        <a href="https://www.babelio.com/livres/Broca-Meurtre-artificiel/1626956" target="_blank" rel="noopener">Babelio</a>
+        <a href="https://www.facebook.com/profile.php?id=61553146790757&amp;locale=fr_FR" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/in/xavier-de-broca-03b29313/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
 
     </div>
 

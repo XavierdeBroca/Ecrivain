@@ -7,7 +7,7 @@
   <meta name="description" content="L’intelligence ne fait pas le bonheur : un polar californien d’anticipation de Xavier de Broca." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="book.css" />
   <style>
     :root { --book-accent: #896f40; --book-bg-a: #136b91; --book-bg-b: #0d425c; --book-spine: #164b62; }
@@ -33,11 +33,13 @@
     <a href="index.html" class="nav__brand">
       <span class="nav__brand-mark">Xavier de Broca</span>
     </a>
-    <nav class="nav__links" aria-label="Navigation">
+    <nav class="nav__links" aria-label="Navigation principale">
       <a href="index.html#oeuvres">Œuvres</a>
       <a href="index.html#auteur">L'auteur</a>
+      <a href="textes.html">Textes</a>
       <a href="index.html#univers">Univers</a>
-      <a href="contact.html">Contact</a>
+      <a href="medias.html">Médias</a>
+      <a href="index.html#contact">Contact</a>
     </nav>
     <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -47,11 +49,7 @@
   <!-- HERO -->
   <section class="book-hero">
     <div class="book-hero__cover reveal" data-reveal>
-      <div class="book-3d">
-        <div class="book-3d__spine"><span>L’intelligence ne fait pas le bonheur · Xavier de Broca</span></div>
-        <div class="book-3d__front"><img class="book-3d__image" src="cover-intelligence.webp" alt="Couverture de L’intelligence ne fait pas le bonheur" /></div>
-        <div class="book-3d__shadow"></div>
-      </div>
+      <img class="book-cover-original" src="cover-intelligence.webp" alt="Couverture de L’intelligence ne fait pas le bonheur" />
     </div>
     <div class="book-hero__content">
       <a href="index.html#oeuvres" class="book-hero__back reveal" data-reveal>← Tous les livres</a>
@@ -59,14 +57,15 @@
       <h1 class="book-hero__title book-hero__title--long reveal" data-reveal>L’intelligence ne fait pas le bonheur</h1>
       <p class="book-hero__lead reveal" data-reveal><strong>Heureux ou intelligent, faut-il choisir ?</strong><br><br>Si l’intelligence ne fait pas le bonheur,<br>Un bon roman, lui, peut y contribuer.</p>
       <div class="book-hero__meta reveal" data-reveal>
-        <div class="book-hero__meta-item"><span>Autoédition</span><strong>Bookelis</strong></div>
+        <div class="book-hero__meta-item"><span aria-hidden="true">&nbsp;</span><strong>Bookelis</strong></div>
         <div class="book-hero__meta-item"><span>Année</span><strong>2027</strong></div>
         <div class="book-hero__meta-item"><span>Pages</span><strong>218</strong></div>
         <div class="book-hero__meta-item"><span>Genre</span><strong>Roman</strong></div>
       </div>
-      <p class="book-availability reveal" data-reveal>Disponible en librairie et sur les principales plateformes, à partir de février 2027.</p>
+      <p class="book-availability reveal" data-reveal>Disponible en librairie (20 €) et sur les principales plateformes, à partir de février 2027.</p>
+      <p class="book-digital reveal" data-reveal>Édition numérique déjà disponible sur le site Bookelis.</p>
       <div class="book-hero__cta reveal" data-reveal>
-        <a href="https://livres.bookelis.com/policier/83639-L-intelligence-ne-fait-pas-le-bonheur.html" class="btn btn--primary" target="_blank" rel="noopener">Commander sur le site</a>
+        <a href="https://livres.bookelis.com/policier/83639-L-intelligence-ne-fait-pas-le-bonheur.html" class="btn btn--primary btn--order" target="_blank" rel="noopener"><span>Commander sur le site</span><span>Numérique, broché</span></a>
         <a href="contact.html" class="btn btn--ghost">Écrire à l’auteur</a>
       </div>
     </div>
