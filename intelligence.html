@@ -7,7 +7,7 @@
   <meta name="description" content="L’intelligence ne fait pas le bonheur : un polar californien d’anticipation de Xavier de Broca." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="book.css" />
   <style>
     :root { --book-accent: #896f40; --book-bg-a: #136b91; --book-bg-b: #0d425c; --book-spine: #164b62; }
@@ -17,6 +17,7 @@
     .other-book-card__cover[data-cover="mission"]     { background: linear-gradient(160deg, #2a2113, #120d05); color: #e0c884; }
     .other-book-card__cover[data-cover="confinitude"] { background: linear-gradient(160deg, #243024, #0c130c); color: #9ec79a; }
     .other-book-card__cover[data-cover="ateliers"]    { background: linear-gradient(160deg, #311d24, #14080d); color: #d68faa; }
+    .book-availability strong, .book-digital strong { font-weight: 700; color: var(--ink); }
     /* Circuit decoration on hero */
     .book-hero { position: relative; overflow: hidden; }
     .book-hero::before {
@@ -62,7 +63,7 @@
         <div class="book-hero__meta-item"><span>Pages</span><strong>218</strong></div>
         <div class="book-hero__meta-item"><span>Genre</span><strong>Roman</strong></div>
       </div>
-      <p class="book-availability reveal" data-reveal>Disponible en librairie (20 €) et sur les principales plateformes, à partir de février 2027.</p>
+      <p class="book-availability reveal" data-reveal><strong>Disponible en librairie (20 €) et sur les principales plateformes, à partir de février 2027.</strong></p>
       <p class="book-digital reveal" data-reveal><strong>Édition numérique (6,99 €) déjà disponible sur le site Bookelis.</strong></p>
       <div class="book-hero__cta reveal" data-reveal>
         <a href="https://livres.bookelis.com/policier/83639-L-intelligence-ne-fait-pas-le-bonheur.html" class="btn btn--primary btn--order" target="_blank" rel="noopener"><span>Commander sur le site</span><span>Numérique, broché</span></a>
