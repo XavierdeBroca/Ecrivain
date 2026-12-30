@@ -884,3 +884,34 @@ section { position: relative; z-index: 2; }
 .universe .universe-quotes { padding-top: 20px; padding-bottom: 0; gap: 1.25rem; }
 .universe .universe-quote + .universe-quote { padding-top: 1rem; }
 .universe .quote-band__source { margin-top: .65rem; }
+
+/* Catalogue : couverture encadrée, informations de lecture à gauche. */
+.book { display: grid; grid-template-columns: minmax(0, clamp(104px, 14vw, 155px)) minmax(0, 1fr); align-items: start; }
+.book__left { display: flex; flex-direction: column; align-items: center; min-width: 0; gap: .55rem; text-align: center; }
+.book__left .book__tag { font-weight: 600; margin: 0; letter-spacing: .07em; line-height: 1.35; color: #79513a; overflow-wrap: anywhere; }
+.book__left .book__cover--photo { width: 100%; flex: none; transform: none; border: 1px solid #a28d79; border-radius: 4px; padding: 3px; background: #f5f2eb; box-shadow: 0 3px 8px rgba(26,24,18,.15); }
+.book__left .book__meta { display: flex; flex-direction: column; gap: .3rem; padding: 0; margin: 0; color: var(--ink-dim); font-size: .79rem; letter-spacing: 0; line-height: 1.4; }
+.book__left .book__more { display: block; }
+.book .book__title { font-weight: 700; }
+.book .book__edition { font-size: .7em; font-weight: 500; white-space: normal; }
+.book[href="confinitude.html"] .book__title { white-space: normal; }
+.contact__availability strong { font-weight: 700; display: block; }
+.contact__digital { margin-top: .55rem; }
+.mobile-section-divider { display: none; }
+@media (max-width: 680px) {
+  .mobile-section-divider { display: flex; align-items: center; gap: .8rem; color: #927b65; width: calc(100% - 40px); margin: 1.15rem auto; position: relative; z-index: 2; font-size: .8rem; }
+  .mobile-section-divider::before, .mobile-section-divider::after { content: ""; height: 1px; background: #a28d79; flex: 1; }
+  .mobile-section-divider span { letter-spacing: .24em; white-space: nowrap; }
+  #oeuvres, #auteur, #univers, #contact { scroll-margin-top: 85px; padding-top: 1.65rem; }
+  .works__grid { margin-top: 1.65rem; padding-inline: 14px; gap: 1rem; }
+  .book { grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: .8rem; padding: .8rem; }
+  .book__left .book__tag { font-size: .66rem; }
+  .book .book__title { font-size: clamp(1.18rem, 5vw, 1.55rem); line-height: 1.1; }
+  .book[href="confinitude.html"] .book__title { font-size: clamp(1.18rem, 5vw, 1.55rem); }
+  .book__desc { font-size: .9rem; line-height: 1.58; }
+  .book__left .book__meta { font-size: .76rem; }
+  .hero { padding-bottom: 1.4rem; }
+  .works + .quote-band { padding-bottom: 1.5rem; }
+  .author { padding-bottom: 1.5rem; }
+  .universe { padding-bottom: 1.5rem; }
+}
